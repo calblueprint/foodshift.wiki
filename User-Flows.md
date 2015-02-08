@@ -1,7 +1,7 @@
 # User Flows
 
 ## Donor
-1. Donor fills out food donation form and clicks `Donate`
+1. Donor fills out food donation form and clicks 'Donate'
     1. If the donor is signed in, the donor is redirected to the landing page and is done with the submission process
     2. If the donor isn't signed in, modal opens to prompt user to create an account    
         1. If donor creates an account, take them to a second page where they can fill out additional information about their profile
